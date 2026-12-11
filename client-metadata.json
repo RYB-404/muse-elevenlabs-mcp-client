@@ -1,0 +1,16 @@
+{
+  "client_id": "https://ryb-404.github.io/muse-elevenlabs-mcp-client/client-metadata.json",
+  "client_name": "Muse - ElevenLabs MCP",
+  "redirect_uris": [
+    "https://agent.meta.ai/api/hatch/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech speech_history_read flows"
+}
